@@ -26,7 +26,7 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
-browser = ["browser-use>=0.13,<0.14"]
+browser = ["browser-use>=0.13,<1.1"]
 
 [build-system]
 requires = ["hatchling>=1.27"]
